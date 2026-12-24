@@ -1,0 +1,14 @@
+{
+  "name": "career-guide-liberia",
+  "version": "1.0.0",
+  "description": "Career guidance for students and young people in Liberia",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test",
+    "set-role": "node scripts/set-role.js"
+  }
+}
